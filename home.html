@@ -1,1 +1,232 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- Google Tag Manager -->
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-NZMCVSTX"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
+<!-- End Google Tag Manager -->
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Home — Dopperly</title>
+<meta name="description" content="Dopperly's home pairs: designer pieces and the alternatives that match them on quality — one honest verdict each.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #faf9f7;
+  --surface: #ffffff;
+  --text: #1a1a1a;
+  --muted: #6b6560;
+  --accent: #c45c26;
+  --alt: #2d6a4f;
+  --orig: #9b2226;
+  --border: #e8e4df;
+  --shadow: 0 4px 20px rgba(0,0,0,0.06);
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Inter, system-ui, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+.serif { font-family: Fraunces, Georgia, serif; }
+a { color: inherit; text-decoration: none; }
+.site-header {
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 16px 20px;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.header-inner { display: flex; justify-content: space-between; align-items: center; max-width: 640px; margin: 0 auto; }
+.logo { font-size: 1.6rem; font-weight: 600; }
+.logo span { color: var(--accent); }
+.tagline { display: block; font-size: 0.75rem; color: var(--muted); font-weight: 400; }
+.main-nav { display: flex; gap: 16px; font-size: 0.9rem; }
+.nav-cta { background: var(--accent); color: white; padding: 6px 12px; border-radius: 20px; }
+.crumbs { max-width: 640px; margin: 16px auto; padding: 0 20px; font-size: 0.85rem; color: var(--muted); }
+.cat-head { max-width: 640px; margin: 0 auto 12px; padding: 0 20px; display: flex; justify-content: space-between; align-items: baseline; }
+.cat-head h1 { margin: 0; font-size: 2rem; }
+.cat-count { color: var(--muted); font-size: 0.9rem; }
+.pills { max-width: 640px; margin: 0 auto 16px; padding: 0 20px; display: flex; gap: 8px; overflow-x: auto; }
+.pills a { padding: 6px 14px; border-radius: 20px; background: var(--surface); border: 1px solid var(--border); font-size: 0.85rem; white-space: nowrap; }
+.pills a.on { background: var(--text); color: white; border-color: var(--text); }
+.cat-toolbar { max-width: 640px; margin: 0 auto 20px; padding: 0 20px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.cat-filters { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; }
+.cat-filters label, .cat-sort { font-size: 0.8rem; color: var(--muted); display: flex; align-items: center; gap: 6px; }
+select { padding: 6px 10px; border: 1px solid var(--border); border-radius: 8px; background: var(--surface); font-size: 0.85rem; }
+.cat-main { max-width: 640px; margin: 0 auto; padding: 0 16px 40px; }
+.cat-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.cat-tile {
+  background: var(--surface);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: var(--shadow);
+  border: 1px solid var(--border);
+}
+.cat-tile-media {
+  display: block;
+  aspect-ratio: 1 / 1;
+  background: #f3f0ec;
+  overflow: hidden;
+}
+.cat-tile-media img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.cat-tile h3 {
+  margin: 0;
+  padding: 14px 16px 4px;
+  font-size: 1.15rem;
+  font-family: Fraunces, Georgia, serif;
+}
+.cat-tile-prices {
+  margin: 0;
+  padding: 0 16px 8px;
+  font-size: 0.95rem;
+}
+.cat-tile-prices .alt {
+  font-weight: 700;
+  color: var(--alt);
+  font-size: 1.2rem;
+}
+.cat-tile-prices .other { color: var(--muted); font-size: 0.85rem; }
+.cat-tag {
+  display: inline-block;
+  margin: 0 16px 16px;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  background: #e8f5e9;
+  color: var(--alt);
+}
+.cat-tag.orig {
+  background: #fdecea;
+  color: var(--orig);
+}
+.site-footer { border-top: 1px solid var(--border); padding: 24px 20px; text-align: center; font-size: 0.8rem; color: var(--muted); }
+@media (min-width: 700px) {
+  .cat-grid { gap: 24px; }
+  .cat-tile { border-radius: 18px; }
+}
+</style>
+</head>
+<body>
+<header class="site-header">
+  <div class="header-inner">
+    <div>
+      <a class="logo serif" href="../index.html">Dopper<span>ly</span></a>
+      <span class="tagline">Pay for quality. Not for logos.</span>
+    </div>
+    <nav class="main-nav">
+      <a href="../index.html">The Board</a>
+      <a href="../about.html">How We Vet</a>
+      <a class="nav-cta" href="../index.html#alerts">Get the Drops</a>
+    </nav>
+  </div>
+</header>
+
+<nav class="crumbs"><a href="../index.html">The Board</a><span aria-hidden="true"> › </span><span>Home</span></nav>
+
+<div class="cat-head">
+  <h1 class="serif">Home</h1>
+  <span class="cat-count" id="results">29 pairs</span>
+</div>
+
+<nav class="pills">
+  <a href="../index.html">All</a>
+  <a class="on" href="home.html">Home</a>
+  <a href="beauty.html">Beauty</a>
+  <a href="fashion.html">Fashion</a>
+</nav>
+
+<div class="cat-toolbar">
+  <div class="cat-filters">
+    <label>Verdict
+      <select id="f-verdict">
+        <option value="">All verdicts</option>
+        <option value="alt">Alternative wins</option>
+        <option value="orig">Buy the original</option>
+      </select>
+    </label>
+    <label>Price
+      <select id="f-band">
+        <option value="">Any price</option>
+        <option value="u100">Under $100</option>
+        <option value="100-500">$100–$500</option>
+        <option value="500p">$500+</option>
+      </select>
+    </label>
+  </div>
+  <label class="cat-sort">Sort
+    <select id="sort">
+      <option value="recommended">Recommended</option>
+      <option value="price-low">Price: Low to High</option>
+      <option value="price-high">Price: High to Low</option>
+      <option value="saving">Biggest saving</option>
+    </select>
+  </label>
+</div>
+
+<main class="cat-main">
+  <div class="cat-grid" id="grid">
+PLACEHOLDER_TILES
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div>© 2026 Dopperly. All rights reserved. · <a href="../about.html">How We Vet</a> · <a href="../disclosure.html">Affiliate Disclosure</a></div>
+</footer>
+
+<script>
+(function(){
+  var grid = document.getElementById('grid');
+  var tiles = Array.prototype.slice.call(grid.querySelectorAll('.cat-tile'));
+  var sortSel = document.getElementById('sort');
+  var verdictSel = document.getElementById('f-verdict');
+  var bandSel = document.getElementById('f-band');
+  var results = document.getElementById('results');
+  var total = tiles.length;
+  function bandOf(price){ if(price < 100) return 'u100'; if(price <= 500) return '100-500'; return '500p'; }
+  function apply(){
+    var v = verdictSel.value, b = bandSel.value, s = sortSel.value;
+    var shown = 0;
+    tiles.forEach(function(t){
+      var price = parseFloat(t.getAttribute('data-price')) || 0;
+      var save = parseFloat(t.getAttribute('data-save')) || 0;
+      var verdict = t.getAttribute('data-verdict');
+      var ok = (!v || verdict === v) && (!b || bandOf(price) === b);
+      t.style.display = ok ? '' : 'none';
+      if (ok) shown++;
+    });
+    results.textContent = shown + ' pairs';
+    var visible = tiles.filter(function(t){ return t.style.display !== 'none'; });
+    if (s === 'price-low') visible.sort(function(a,b){ return parseFloat(a.getAttribute('data-price')) - parseFloat(b.getAttribute('data-price')); });
+    else if (s === 'price-high') visible.sort(function(a,b){ return parseFloat(b.getAttribute('data-price')) - parseFloat(a.getAttribute('data-price')); });
+    else if (s === 'saving') visible.sort(function(a,b){ return parseFloat(b.getAttribute('data-save')) - parseFloat(a.getAttribute('data-save')); });
+    else visible.sort(function(a,b){ return parseInt(a.getAttribute('data-index')) - parseInt(b.getAttribute('data-index')); });
+    visible.forEach(function(t){ grid.appendChild(t); });
+  }
+  sortSel.addEventListener('change', apply);
+  verdictSel.addEventListener('change', apply);
+  bandSel.addEventListener('change', apply);
+  apply();
+})();
+</script>
+</body>
+</html>
